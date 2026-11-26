@@ -20,6 +20,8 @@ public class boss : MonoBehaviour
     public float tempoParadoAposHit = 1f;
 
     public float timerParado = 0f;
+    public bool aguardandoInicio = false;
+    public float timerIntroducao = 2f;
 
     private vidaBoss vidaBossScript;
 
@@ -66,8 +68,14 @@ public class boss : MonoBehaviour
 
     private bool quartaFase = false;
     private bool buffFase4Criado = false;
-   
 
+    public bool batalhaIniciada = false;
+
+
+    private void Awake()
+    {
+        anim = visual.GetComponent<Animator>();
+    }
     // Start is called before the first frame update
     void Start()
     {
@@ -88,34 +96,71 @@ public class boss : MonoBehaviour
             return;
         }
 
+        //introducao do boss
+        if (aguardandoInicio)
+        {
+            timerIntroducao -= Time.deltaTime;
+                       
+            rb.velocity = new Vector2(0, rb.velocity.y);
+
+            if (!anim.GetCurrentAnimatorStateInfo(0).IsName("bosspreparo"))
+            {
+                anim.Play("bosspreparo");
+            }
+
+            if(timerIntroducao <= 0)
+            {
+                aguardandoInicio = false;
+                                
+            }
+
+            return;
+        }
+
+        //stun apos receber dano
         if (timerParado > 0)
         {
             timerParado -= Time.deltaTime;
 
+            if (timerParado < 0)
+                timerParado = 0;
+
             rb.velocity = new Vector2(0, rb.velocity.y);
 
-            if (!anim.GetCurrentAnimatorStateInfo(0).IsName("bosshit"))
+            if (!anim.GetCurrentAnimatorStateInfo(0).IsName("bosshit") &&
+                !anim.GetCurrentAnimatorStateInfo(0).IsName("bossparado"))
             {
                 anim.Play("bossparado");
             }
 
             return;
         }
-
-       
+        
+                    
 
         AtualizarSlam();
+              
         AtualizarPerseguicao();
         
                
     } 
+
+    public void IniciarEntrada()
+    {
+        anim.Play("bossfall");
+    }
     public void IniciarTempoParado()
     {
         timerParado = tempoParadoAposHit;
+
+        anim.Play("bossparado");
     }
 
     private void AtualizarPerseguicao()
     {
+        if(!batalhaIniciada)
+            return;
+
         if (preparandoSlam)
         {
             rb.velocity = new Vector2(0, rb.velocity.y);

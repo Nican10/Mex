@@ -36,6 +36,8 @@ public class controle : MonoBehaviour
     public float bounceForce = 10f;
     public int danoStomp = 1;
 
+    public bool controlesAtivos = true;
+
      
 
     private void Start()
@@ -55,6 +57,19 @@ public class controle : MonoBehaviour
         float movimento = Input.GetAxis("Horizontal");
 
         textoScore.text = "Score " + gameManager.instance.score;
+
+        if (!controlesAtivos)
+        {
+            rb.velocity = new Vector2(0f, rb.velocity.y);
+
+            if (rb.velocity.y < 0f)
+                rb.gravityScale = 2f;
+            else
+                rb.gravityScale = 1f;
+
+            anim.Play("parado");
+            return;            
+        }
                
         rb.velocity = new Vector2(movimento * velocidade, rb.velocity.y);
         
