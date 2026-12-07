@@ -34,6 +34,8 @@ public class vidaDoJogador : MonoBehaviour
         if (!podeTomarDano)
             return;
 
+        podeTomarDano = false; //bloqueia novos danos imediatamente
+
         vida -= dano;
 
         Debug.Log("Vida atual: " + vida);

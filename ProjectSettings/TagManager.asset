@@ -9,6 +9,7 @@ TagManager:
   - Inimigo
   - Virar
   - Bandeira
+  - Trampolim
   layers:
   - Default
   - TransparentFX
@@ -16,7 +17,7 @@ TagManager:
   - Chao
   - Water
   - UI
-  - 
+  - MobMorto
   - 
   - 
   - 

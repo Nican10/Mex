@@ -12,6 +12,10 @@ public class vidaBoss : MonoBehaviour
 
     public float tempoVulneravel;
 
+    public GameObject[] serras;
+
+    public trofeu gerenciadorVitoria;
+
     
     private void Start()
     {
@@ -33,10 +37,16 @@ public class vidaBoss : MonoBehaviour
         
         if (vida <= 0)
         {
+            foreach(GameObject serra in serras)
+            {
+                serra.SetActive(false);
+            }
 
             GetComponent<boss>().enabled = false;
 
             anim.Play("bossdie");
+
+            gerenciadorVitoria.IniciarRecompensa();
 
             Destroy(gameObject, 1f);
         }

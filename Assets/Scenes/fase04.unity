@@ -3649,10 +3649,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: trampolim
       objectReference: {fileID: 0}
-    - target: {fileID: 77840516893064617, guid: 7bb21f81eb75c364d8c0b2ce63f11aef, type: 3}
-      propertyPath: m_TagString
-      value: Untagged
-      objectReference: {fileID: 0}
     - target: {fileID: 3801713351764719395, guid: 7bb21f81eb75c364d8c0b2ce63f11aef, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.25

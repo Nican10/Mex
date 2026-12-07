@@ -120,7 +120,7 @@ public class inimigoPatrulha : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.CompareTag("Parede") || collision.gameObject.CompareTag("Inimigo"))
+        if (collision.gameObject.CompareTag("Parede") || collision.gameObject.CompareTag("Inimigo")|| collision.gameObject.CompareTag("Trampolim"))
         {
             Virar();
         }

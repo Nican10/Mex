@@ -32,8 +32,10 @@ public class vidaDoInimigo : MonoBehaviour
         if( vida <= 0 )
         {
             tomandoDano = true;
-
+                       
             GetComponent<inimigoPatrulha>().enabled = false;
+
+            MudarLayer(transform, LayerMask.NameToLayer("MobMorto"));
 
             anim.Play(animacaoHit);
                         
@@ -46,4 +48,14 @@ public class vidaDoInimigo : MonoBehaviour
         tomandoDano = false;
     }
    
+    void MudarLayer(Transform objeto, int layer)
+    {
+        objeto.gameObject.layer = layer; 
+
+        foreach (Transform filho in objeto)
+        {
+            MudarLayer(filho, layer);
+        }
+    }
+
 }

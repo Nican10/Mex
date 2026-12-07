@@ -19,8 +19,11 @@ public class trampolim : MonoBehaviour
         if (collision.gameObject.CompareTag("Player"))
         {
             anim.Play("trampolim");
+
+            collision.gameObject.GetComponent<Rigidbody2D>().velocity = new Vector2(collision.gameObject.GetComponent<Rigidbody2D>().velocity.x, impulso);
+
         }
 
-        collision.gameObject.GetComponent<Rigidbody2D>().velocity = new Vector2(collision.gameObject.GetComponent<Rigidbody2D>().velocity.x, impulso);
+       
     }
 }
