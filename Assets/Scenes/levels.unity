@@ -268,6 +268,7 @@ GameObject:
   - component: {fileID: 101229425}
   - component: {fileID: 101229424}
   - component: {fileID: 101229423}
+  - component: {fileID: 101229426}
   m_Layer: 5
   m_Name: fase 06
   m_TagString: Untagged
@@ -389,6 +390,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 101229421}
   m_CullTransparentMesh: 1
+--- !u!114 &101229426
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 101229421}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c97735d091dbdeb4e8779002b46d1384, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioSource: {fileID: 1907740449}
+  somMenu: {fileID: 8300000, guid: 485214f8ff7173d40b10b416e549140a, type: 3}
 --- !u!1 &185256670
 GameObject:
   m_ObjectHideFlags: 0
@@ -737,6 +752,7 @@ GameObject:
   - component: {fileID: 670471837}
   - component: {fileID: 670471836}
   - component: {fileID: 670471835}
+  - component: {fileID: 670471838}
   m_Layer: 5
   m_Name: fase 07
   m_TagString: Untagged
@@ -858,6 +874,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 670471833}
   m_CullTransparentMesh: 1
+--- !u!114 &670471838
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 670471833}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c97735d091dbdeb4e8779002b46d1384, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioSource: {fileID: 1907740449}
+  somMenu: {fileID: 8300000, guid: 485214f8ff7173d40b10b416e549140a, type: 3}
 --- !u!1 &686737355
 GameObject:
   m_ObjectHideFlags: 0
@@ -966,6 +996,7 @@ RectTransform:
   - {fileID: 2132016294}
   - {fileID: 700142658}
   - {fileID: 1895470704}
+  - {fileID: 1907740448}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -997,6 +1028,7 @@ GameObject:
   - component: {fileID: 700142661}
   - component: {fileID: 700142660}
   - component: {fileID: 700142659}
+  - component: {fileID: 700142662}
   m_Layer: 5
   m_Name: fase 10
   m_TagString: Untagged
@@ -1118,6 +1150,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 700142657}
   m_CullTransparentMesh: 1
+--- !u!114 &700142662
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 700142657}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c97735d091dbdeb4e8779002b46d1384, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioSource: {fileID: 1907740449}
+  somMenu: {fileID: 8300000, guid: 485214f8ff7173d40b10b416e549140a, type: 3}
 --- !u!1 &739073424
 GameObject:
   m_ObjectHideFlags: 0
@@ -1356,6 +1402,7 @@ GameObject:
   - component: {fileID: 1120166566}
   - component: {fileID: 1120166565}
   - component: {fileID: 1120166564}
+  - component: {fileID: 1120166567}
   m_Layer: 5
   m_Name: fase 02
   m_TagString: Untagged
@@ -1477,6 +1524,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1120166562}
   m_CullTransparentMesh: 1
+--- !u!114 &1120166567
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1120166562}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c97735d091dbdeb4e8779002b46d1384, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioSource: {fileID: 1907740449}
+  somMenu: {fileID: 8300000, guid: 485214f8ff7173d40b10b416e549140a, type: 3}
 --- !u!1 &1154133812
 GameObject:
   m_ObjectHideFlags: 0
@@ -2295,6 +2356,7 @@ GameObject:
   - component: {fileID: 1424302204}
   - component: {fileID: 1424302203}
   - component: {fileID: 1424302202}
+  - component: {fileID: 1424302205}
   m_Layer: 5
   m_Name: fase 05
   m_TagString: Untagged
@@ -2416,6 +2478,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1424302200}
   m_CullTransparentMesh: 1
+--- !u!114 &1424302205
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1424302200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c97735d091dbdeb4e8779002b46d1384, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioSource: {fileID: 1907740449}
+  somMenu: {fileID: 8300000, guid: 485214f8ff7173d40b10b416e549140a, type: 3}
 --- !u!1 &1461431146
 GameObject:
   m_ObjectHideFlags: 0
@@ -2428,6 +2504,7 @@ GameObject:
   - component: {fileID: 1461431150}
   - component: {fileID: 1461431149}
   - component: {fileID: 1461431148}
+  - component: {fileID: 1461431151}
   m_Layer: 5
   m_Name: fase 04
   m_TagString: Untagged
@@ -2549,6 +2626,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1461431146}
   m_CullTransparentMesh: 1
+--- !u!114 &1461431151
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1461431146}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c97735d091dbdeb4e8779002b46d1384, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioSource: {fileID: 1907740449}
+  somMenu: {fileID: 8300000, guid: 485214f8ff7173d40b10b416e549140a, type: 3}
 --- !u!1 &1496086316
 GameObject:
   m_ObjectHideFlags: 0
@@ -2561,6 +2652,7 @@ GameObject:
   - component: {fileID: 1496086320}
   - component: {fileID: 1496086319}
   - component: {fileID: 1496086318}
+  - component: {fileID: 1496086321}
   m_Layer: 5
   m_Name: fase 03
   m_TagString: Untagged
@@ -2682,6 +2774,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1496086316}
   m_CullTransparentMesh: 1
+--- !u!114 &1496086321
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1496086316}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c97735d091dbdeb4e8779002b46d1384, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioSource: {fileID: 1907740449}
+  somMenu: {fileID: 8300000, guid: 485214f8ff7173d40b10b416e549140a, type: 3}
 --- !u!1 &1535000651
 GameObject:
   m_ObjectHideFlags: 0
@@ -2903,6 +3009,7 @@ GameObject:
   - component: {fileID: 1849021845}
   - component: {fileID: 1849021844}
   - component: {fileID: 1849021843}
+  - component: {fileID: 1849021846}
   m_Layer: 5
   m_Name: fase 08
   m_TagString: Untagged
@@ -3024,6 +3131,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1849021841}
   m_CullTransparentMesh: 1
+--- !u!114 &1849021846
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1849021841}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c97735d091dbdeb4e8779002b46d1384, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioSource: {fileID: 1907740449}
+  somMenu: {fileID: 8300000, guid: 485214f8ff7173d40b10b416e549140a, type: 3}
 --- !u!1 &1861175448
 GameObject:
   m_ObjectHideFlags: 0
@@ -3170,6 +3291,7 @@ GameObject:
   - component: {fileID: 1893704130}
   - component: {fileID: 1893704129}
   - component: {fileID: 1893704128}
+  - component: {fileID: 1893704131}
   m_Layer: 5
   m_Name: fase 01
   m_TagString: Untagged
@@ -3291,6 +3413,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1893704126}
   m_CullTransparentMesh: 1
+--- !u!114 &1893704131
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1893704126}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c97735d091dbdeb4e8779002b46d1384, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioSource: {fileID: 1907740449}
+  somMenu: {fileID: 8300000, guid: 485214f8ff7173d40b10b416e549140a, type: 3}
 --- !u!1 &1895470703
 GameObject:
   m_ObjectHideFlags: 0
@@ -3303,6 +3439,7 @@ GameObject:
   - component: {fileID: 1895470707}
   - component: {fileID: 1895470706}
   - component: {fileID: 1895470705}
+  - component: {fileID: 1895470708}
   m_Layer: 5
   m_Name: Back
   m_TagString: Untagged
@@ -3424,6 +3561,152 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1895470703}
   m_CullTransparentMesh: 1
+--- !u!114 &1895470708
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1895470703}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c97735d091dbdeb4e8779002b46d1384, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioSource: {fileID: 1907740449}
+  somMenu: {fileID: 8300000, guid: 485214f8ff7173d40b10b416e549140a, type: 3}
+--- !u!1 &1907740447
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1907740448}
+  - component: {fileID: 1907740449}
+  m_Layer: 5
+  m_Name: Audio Source
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1907740448
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1907740447}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 686737359}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!82 &1907740449
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1907740447}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &2132016293
 GameObject:
   m_ObjectHideFlags: 0
@@ -3436,6 +3719,7 @@ GameObject:
   - component: {fileID: 2132016297}
   - component: {fileID: 2132016296}
   - component: {fileID: 2132016295}
+  - component: {fileID: 2132016298}
   m_Layer: 5
   m_Name: fase 09
   m_TagString: Untagged
@@ -3557,6 +3841,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2132016293}
   m_CullTransparentMesh: 1
+--- !u!114 &2132016298
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2132016293}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c97735d091dbdeb4e8779002b46d1384, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioSource: {fileID: 1907740449}
+  somMenu: {fileID: 8300000, guid: 485214f8ff7173d40b10b416e549140a, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
