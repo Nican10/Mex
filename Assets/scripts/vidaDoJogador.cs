@@ -19,6 +19,8 @@ public class vidaDoJogador : MonoBehaviour
 
     private SpriteRenderer sprite;
 
+    public AudioClip somHit;
+
     
     void Start()
     {
@@ -41,6 +43,8 @@ public class vidaDoJogador : MonoBehaviour
         Debug.Log("Vida atual: " + vida);
 
         tomandoDano = true;
+
+        AudioSource.PlayClipAtPoint(somHit, transform.position);
 
         anim.Play("recebendodano");        
 

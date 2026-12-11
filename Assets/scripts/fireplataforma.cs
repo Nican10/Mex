@@ -11,6 +11,8 @@ public class fireplataforma : MonoBehaviour
     public float tempoDesligar = 1f;
 
     public GameObject areaDano;
+
+    public AudioClip somFogo;
     // Start is called before the first frame update
     void Start()
     {
@@ -25,6 +27,8 @@ public class fireplataforma : MonoBehaviour
 
             Invoke("AtivarFogo", tempo);
 
+           
+
         }
     }
     void AtivarFogo()
@@ -32,6 +36,8 @@ public class fireplataforma : MonoBehaviour
         anim.Play("fireplataformaon");
 
         areaDano.SetActive(true);
+
+        AudioSource.PlayClipAtPoint(somFogo, transform.position);
 
         Invoke("DesativarFogo", tempoDesligar);
     }

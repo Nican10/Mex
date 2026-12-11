@@ -8,6 +8,8 @@ public class trampolim : MonoBehaviour
 
     public float impulso = 15f;
 
+    public AudioClip somPulo;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -18,6 +20,8 @@ public class trampolim : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Player"))
         {
+            AudioSource.PlayClipAtPoint(somPulo, transform.position);
+
             anim.Play("trampolim");
 
             collision.gameObject.GetComponent<Rigidbody2D>().velocity = new Vector2(collision.gameObject.GetComponent<Rigidbody2D>().velocity.x, impulso);
