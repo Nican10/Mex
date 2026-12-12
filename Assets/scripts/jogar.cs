@@ -6,7 +6,9 @@ public class jogar : MonoBehaviour
 { 
     public void Jogar()
     {
+        gameManager.instance.pararMusica();
         gameManager.instance.ResetarJogo();
+
         SceneManager.LoadScene("tutorial");
     }
            

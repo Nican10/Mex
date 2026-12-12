@@ -25,6 +25,7 @@ public class pause : MonoBehaviour
     public void Menu()
     {
         Time.timeScale = 1f;
+        gameManager.instance.TocarMusica();
         SceneManager.LoadScene("menu");
     }
 

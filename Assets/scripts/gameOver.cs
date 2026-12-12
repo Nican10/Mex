@@ -26,7 +26,7 @@ public class gameOver : MonoBehaviour
     }
     public void Sair()
     {
-        Debug.Log("cliquei no giveup");
+        gameManager.instance.TocarMusica();
         SceneManager.LoadScene("menu");
       
     }

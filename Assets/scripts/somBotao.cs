@@ -6,7 +6,6 @@ using UnityEngine.EventSystems;
 
 public class somBotao : MonoBehaviour, IPointerEnterHandler, IPointerClickHandler
 {
-    public AudioSource audioSource;
     public AudioClip somMenu;
 
     public void OnPointerEnter(PointerEventData eventData)
@@ -21,7 +20,10 @@ public class somBotao : MonoBehaviour, IPointerEnterHandler, IPointerClickHandle
 
     void TocarSom()
     {
-        audioSource.PlayOneShot(somMenu);
+        if (gameManager.instance != null)
+        {
+            gameManager.instance.musicaMenu.PlayOneShot(somMenu);
+        }
     }
 
 }
