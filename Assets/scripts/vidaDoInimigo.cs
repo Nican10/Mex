@@ -11,6 +11,8 @@ public class vidaDoInimigo : MonoBehaviour
     public bool tomandoDano;
 
     public string animacaoHit;
+
+    public AudioClip somDano;
     
     private void Start()
     {
@@ -20,6 +22,8 @@ public class vidaDoInimigo : MonoBehaviour
     public void ReceberDano(int dano)
     {
         tomandoDano = true;
+
+        AudioSource.PlayClipAtPoint(somDano, transform.position);
 
         anim.Play(animacaoHit);
 

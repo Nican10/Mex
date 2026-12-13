@@ -9,10 +9,13 @@ public class plataformatrap : MonoBehaviour
     private bool ativou;
 
     public float tempo;
-    // Start is called before the first frame update
+
+    public AudioClip somHelice;
+
     void Start()
     {
         anim = GetComponent<Animator>();
+        AudioSource.PlayClipAtPoint(somHelice, transform.position);
     }
 
     private void OnCollisionEnter2D(Collision2D collision)

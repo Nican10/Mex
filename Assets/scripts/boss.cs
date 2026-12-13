@@ -71,6 +71,8 @@ public class boss : MonoBehaviour
 
     public bool batalhaIniciada = false;
 
+    public AudioClip somSlam;
+
 
     private void Awake()
     {
@@ -258,6 +260,7 @@ public class boss : MonoBehaviour
         {
             
             anim.Play("bossslam");
+            AudioSource.PlayClipAtPoint(somSlam, transform.position);
         }
 
         //enquanto esta preparando o slam nao conta o tempo para o proximo
