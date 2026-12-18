@@ -9,10 +9,14 @@ public class spike : MonoBehaviour
     private Rigidbody2D rb;
     private bool jaQuicou = false;
 
+    public AudioClip somImpacto;
+    private AudioSource audioSource;
+
 
     private void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        audioSource = GetComponent<AudioSource>();
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -33,6 +37,8 @@ public class spike : MonoBehaviour
             {
                 rbBandeira.gravityScale = 1f;
             }
+            AudioSource.PlayClipAtPoint(somImpacto, Camera.main.transform.position, 1f);
+
             Destroy(collision.gameObject, 1f);
             Destroy(gameObject, 0.1f);
         }
@@ -41,6 +47,8 @@ public class spike : MonoBehaviour
         if (!jaQuicou && collision.gameObject.CompareTag("Chao"))
         {
             jaQuicou = true;
+
+            audioSource.PlayOneShot(somImpacto);
 
             rb.velocity = new Vector2(rb.velocity.x, forcaQuicar);
         }

@@ -195,7 +195,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   tempo: 0
-  somHelice: {fileID: 8300000, guid: 179ced4972e0f354e932b6fe31644bd0, type: 3}
+  somHelice: {fileID: 8300000, guid: 54de74265f707ac41ba03ca64c0d78eb, type: 3}
+  somTrap: {fileID: 8300000, guid: b26ede63ef144c346a761860cf4b2a0c, type: 3}
 --- !u!82 &-4754512333440949702
 AudioSource:
   m_ObjectHideFlags: 0
@@ -216,8 +217,8 @@ AudioSource:
   SpatializePostEffects: 0
   Priority: 128
   DopplerLevel: 1
-  MinDistance: 1
-  MaxDistance: 500
+  MinDistance: 2
+  MaxDistance: 10
   Pan2D: 0
   rolloffMode: 0
   BypassEffects: 0
@@ -252,7 +253,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0
+      value: 1
       inSlope: 0
       outSlope: 0
       tangentMode: 0

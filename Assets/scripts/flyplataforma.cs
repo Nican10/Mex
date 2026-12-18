@@ -12,7 +12,7 @@ public class flyplataforma : MonoBehaviour
 
     private GameObject player;
     private bool playerAgarrado;
-    // Start is called before the first frame update
+
     void Start()
     {
         

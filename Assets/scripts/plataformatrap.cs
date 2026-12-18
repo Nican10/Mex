@@ -12,6 +12,8 @@ public class plataformatrap : MonoBehaviour
 
     public AudioClip somHelice;
 
+    public AudioClip somTrap;
+
     void Start()
     {
         anim = GetComponent<Animator>();
@@ -23,6 +25,8 @@ public class plataformatrap : MonoBehaviour
         if (collision.gameObject.CompareTag("Player") && !ativou)
         {
             ativou = true;
+
+            AudioSource.PlayClipAtPoint(somTrap, transform.position);
 
             anim.Play("plataformasumindo");
 

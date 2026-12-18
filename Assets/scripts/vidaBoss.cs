@@ -4,7 +4,10 @@ using UnityEngine;
 
 public class vidaBoss : MonoBehaviour
 {
-    public int vida = 1000;
+    public barraVidaBoss barra;
+    public int vidaMaxima = 10000;
+
+    public int vida = 10000;
 
     Animator anim;
 
@@ -32,6 +35,9 @@ public class vidaBoss : MonoBehaviour
         anim.Play("bosshit");
 
         vida -= dano;
+        vida = Mathf.Max(0, vida);
+
+        barra.AtualizarVida(vida, vidaMaxima);
 
         Debug.Log("Vida do Boss: " + vida);
         

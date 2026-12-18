@@ -7,6 +7,8 @@ public class ativacaofinal2 : MonoBehaviour
     public controle jogador;
     public boss bossScript;
     public caixahit caixa;
+    public barraVidaBoss barra;
+
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.CompareTag("Player"))
@@ -24,7 +26,10 @@ public class ativacaofinal2 : MonoBehaviour
         jogador.controlesAtivos = true;
         bossScript.aguardandoInicio = true;
         bossScript.timerIntroducao = 2f;
-        bossScript.batalhaIniciada = true;  
+        bossScript.batalhaIniciada = true;
+
+        barra.Mostrar();
+        bossScript.GetComponent<vidaBoss>().barra = barra;
     }
 
     IEnumerator EsperarCaixa()
