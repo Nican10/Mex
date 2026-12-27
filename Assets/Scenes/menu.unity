@@ -855,7 +855,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c97735d091dbdeb4e8779002b46d1384, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  audioSource: {fileID: 1643684807}
   somMenu: {fileID: 8300000, guid: 485214f8ff7173d40b10b416e549140a, type: 3}
 --- !u!1 &1170891186
 GameObject:
@@ -1137,7 +1136,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c97735d091dbdeb4e8779002b46d1384, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  audioSource: {fileID: 1643684807}
   somMenu: {fileID: 8300000, guid: 485214f8ff7173d40b10b416e549140a, type: 3}
 --- !u!1 &1643684804
 GameObject:
@@ -1150,6 +1148,7 @@ GameObject:
   - component: {fileID: 1643684805}
   - component: {fileID: 1643684806}
   - component: {fileID: 1643684807}
+  - component: {fileID: 1643684808}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -1188,6 +1187,12 @@ MonoBehaviour:
   score: 0
   scoreInicioDaFase: 0
   musicaMenu: {fileID: 1643684807}
+  musicaFases: {fileID: 1643684808}
+  musicaDia: {fileID: 8300000, guid: 1f88692e0a171a841b4b4e53a9398ea6, type: 3}
+  musicaTarde: {fileID: 8300000, guid: a903990a48412a644b58a43577e3c0fb, type: 3}
+  musicaNoite: {fileID: 8300000, guid: b96cc32ac10c9d54c874afb85b24525a, type: 3}
+  musicaBoss: {fileID: 8300000, guid: 7977d56ba49df5f4cb8d2ce590904d71, type: 3}
+  musicaSecreta: {fileID: 8300000, guid: 07cb5eaf441c25742a7159ee473e3909, type: 3}
 --- !u!82 &1643684807
 AudioSource:
   m_ObjectHideFlags: 0
@@ -1199,6 +1204,102 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: 946831b716be86c49b3b7122d17d9e43, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!82 &1643684808
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1643684804}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -1775,7 +1876,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c97735d091dbdeb4e8779002b46d1384, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  audioSource: {fileID: 1643684807}
   somMenu: {fileID: 8300000, guid: 485214f8ff7173d40b10b416e549140a, type: 3}
 --- !u!1 &2050457178
 GameObject:
@@ -1923,7 +2023,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c97735d091dbdeb4e8779002b46d1384, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  audioSource: {fileID: 1643684807}
   somMenu: {fileID: 8300000, guid: 485214f8ff7173d40b10b416e549140a, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

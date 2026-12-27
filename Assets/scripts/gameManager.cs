@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SocialPlatforms.Impl;
+using UnityEngine.SceneManagement;
 
 public class gameManager : MonoBehaviour
 {
@@ -12,6 +13,14 @@ public class gameManager : MonoBehaviour
     public int scoreInicioDaFase = 0;
 
     public AudioSource musicaMenu;
+    public AudioSource musicaFases;
+    public AudioClip musicaDia;
+    public AudioClip musicaTarde;
+    public AudioClip musicaNoite;
+    public AudioClip musicaBoss;
+    public AudioClip musicaSecreta;
+
+    private AudioClip musicaAtual;
 
     void Awake()
     {
@@ -19,6 +28,8 @@ public class gameManager : MonoBehaviour
         {
             instance = this;
             DontDestroyOnLoad(gameObject);
+
+            SceneManager.sceneLoaded += AoCarregarCena;
 
             musicaMenu.Play();
         }
@@ -56,5 +67,71 @@ public class gameManager : MonoBehaviour
             musicaMenu.Play();
         }
     }
-    
+
+    public void TocarMusicaFase(AudioClip musica)
+    {
+        if (musica == null) return;
+
+        if (musicaAtual == musica & musicaFases.isPlaying)
+            return; 
+
+        musicaAtual = musica;
+        musicaFases.clip = musica;
+        musicaFases.Play();
+
+    }
+
+    private void verificarMusicaFase(string nomeCena)
+    {
+        if (nomeCena == "fase01" ||
+            nomeCena == "fase02" ||
+            nomeCena == "fase03")
+        {
+            TocarMusicaFase(musicaDia);
+        }
+
+        else if (nomeCena == "fase04" ||
+            nomeCena == "fase05" ||
+            nomeCena == "fase06")
+        {
+            TocarMusicaFase(musicaTarde);
+        }
+
+        else if (nomeCena == "fase07" ||
+            nomeCena == "fase08" ||
+            nomeCena == "fase09")
+        {
+            TocarMusicaFase(musicaNoite);
+        }
+
+        else if (nomeCena == "fase10")
+        {
+            TocarMusicaFase(musicaBoss);
+        }
+
+        else if(nomeCena =="fasesecreta")
+
+        {
+            TocarMusicaFase(musicaSecreta);
+        }
+        else
+        {
+            musicaFases.Stop();
+            musicaAtual = null;
+        }
+    }
+
+    private void AoCarregarCena(Scene cena, LoadSceneMode modo)
+    {
+        verificarMusicaFase(cena.name);
+    }
+
+    private void OnDestroy()
+    {
+        if (instance == this)
+        {
+            SceneManager.sceneLoaded -= AoCarregarCena;
+        }
+    }
+
 }
