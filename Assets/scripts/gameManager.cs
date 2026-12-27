@@ -14,6 +14,7 @@ public class gameManager : MonoBehaviour
 
     public AudioSource musicaMenu;
     public AudioSource musicaFases;
+    public AudioSource somBotoes;
     public AudioClip musicaDia;
     public AudioClip musicaTarde;
     public AudioClip musicaNoite;
@@ -27,6 +28,9 @@ public class gameManager : MonoBehaviour
         if (instance == null)
         {
             instance = this;
+
+            somBotoes.ignoreListenerPause = true;
+
             DontDestroyOnLoad(gameObject);
 
             SceneManager.sceneLoaded += AoCarregarCena;
@@ -79,6 +83,12 @@ public class gameManager : MonoBehaviour
         musicaFases.clip = musica;
         musicaFases.Play();
 
+    }
+
+    public void PararMusicaFase()
+    {
+        musicaFases.Stop();
+        musicaAtual = null;
     }
 
     private void verificarMusicaFase(string nomeCena)

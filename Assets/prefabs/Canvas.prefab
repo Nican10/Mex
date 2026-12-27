@@ -178,7 +178,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_IgnoreReversedGraphics: 1
+  m_IgnoreReversedGraphics: 0
   m_BlockingObjects: 0
   m_BlockingMask:
     serializedVersion: 2
@@ -210,6 +210,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   gameOverPanel: {fileID: 2867033763953818530}
   restartButton: {fileID: 3100316443694518127}
+  audioSource: {fileID: 4663463716589633111}
+  musicaGameOver: {fileID: 8300000, guid: a7841aa1b18e3924e8009f8a56362ae2, type: 3}
 --- !u!1 &1043043618102139220
 GameObject:
   m_ObjectHideFlags: 0
@@ -989,7 +991,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c97735d091dbdeb4e8779002b46d1384, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  audioSource: {fileID: 4663463716589633111}
   somMenu: {fileID: 8300000, guid: 485214f8ff7173d40b10b416e549140a, type: 3}
 --- !u!1 &3487364822599264076
 GameObject:
@@ -1041,7 +1042,7 @@ AudioSource:
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
@@ -1323,7 +1324,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c97735d091dbdeb4e8779002b46d1384, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  audioSource: {fileID: 4663463716589633111}
   somMenu: {fileID: 8300000, guid: 485214f8ff7173d40b10b416e549140a, type: 3}
 --- !u!1 &4676220398928102901
 GameObject:
@@ -1471,7 +1471,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c97735d091dbdeb4e8779002b46d1384, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  audioSource: {fileID: 4663463716589633111}
   somMenu: {fileID: 8300000, guid: 485214f8ff7173d40b10b416e549140a, type: 3}
 --- !u!1 &4936843334406336171
 GameObject:
@@ -1619,7 +1618,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c97735d091dbdeb4e8779002b46d1384, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  audioSource: {fileID: 4663463716589633111}
   somMenu: {fileID: 8300000, guid: 485214f8ff7173d40b10b416e549140a, type: 3}
 --- !u!1 &5591487708942385310
 GameObject:
@@ -1767,7 +1765,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c97735d091dbdeb4e8779002b46d1384, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  audioSource: {fileID: 4663463716589633111}
   somMenu: {fileID: 8300000, guid: 485214f8ff7173d40b10b416e549140a, type: 3}
 --- !u!1 &5844221987547393296
 GameObject:

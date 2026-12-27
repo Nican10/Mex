@@ -9,9 +9,19 @@ public class gameOver : MonoBehaviour
     public GameObject gameOverPanel;
     public GameObject restartButton;
 
+    public AudioSource audioSource;
+    public AudioClip musicaGameOver;
+
     public void MostrarGameOver()
     {
+        gameManager.instance.PararMusicaFase();
+
         gameOverPanel.SetActive(true);
+
+        audioSource.clip = musicaGameOver;
+        audioSource.loop = true;
+        audioSource.Play();
+
     }
 
     public void DesativarRestart()

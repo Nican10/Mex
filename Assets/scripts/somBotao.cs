@@ -22,7 +22,7 @@ public class somBotao : MonoBehaviour, IPointerEnterHandler, IPointerClickHandle
     {
         if (gameManager.instance != null)
         {
-            gameManager.instance.musicaMenu.PlayOneShot(somMenu);
+            gameManager.instance.somBotoes.PlayOneShot(somMenu);
         }
     }
 

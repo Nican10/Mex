@@ -13,6 +13,8 @@ public class shuriken : MonoBehaviour
 
     public float direcao = 1f;
 
+    public AudioClip somShuriken;
+
     
     void Start()
     {
@@ -21,7 +23,9 @@ public class shuriken : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
 
         rb.velocity = new Vector2(direcao * velocidade, 0f);
-                
+
+        AudioSource.PlayClipAtPoint(somShuriken, transform.position);
+
         Destroy(gameObject, 3f);
     }
     private void OnTriggerEnter2D(Collider2D collision)
